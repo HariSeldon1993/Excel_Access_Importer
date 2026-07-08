@@ -1,6 +1,6 @@
 #Excel_Access_Importer
 
->>> Visão Geral
+Visão Geral
 
 Aplicação desenvolvida em Python para automatizar a importação e sincronização de registros entre planilhas Microsoft Excel e um banco de dados Microsoft Access.
 O sistema foi desenvolvido para reduzir tarefas manuais de conferência, identificando automaticamente registros já existentes, atualizando informações conforme regras de negócio e inserindo novos registros quando necessário.
